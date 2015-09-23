@@ -1,5 +1,9 @@
 ### Ruby particularities
 
-- [No type checking](https://github.com/alvarobp/tdd-by-example/commit/d42cf8ecd3af19c47f5cb5340aaa4c16e5ea068d)
+- No type checking
+  - [Do not need intermediary step checking that code compiles when changing type of objects in tests](https://github.com/alvarobp/tdd-by-example/commit/d42cf8ecd3af19c47f5cb5340aaa4c16e5ea068d)
+  - [Prevent showing internal classes we expect to have in our test](https://github.com/alvarobp/tdd-by-example/commit/e328252377f1dd7c30c3dc73b74da6bb53574608)
 - [Protected methods for implementing equality](https://github.com/alvarobp/tdd-by-example/commit/8a65d97f3dcd3419b1bff91637c1c676170b653f)
 - [Abstract-like methods](https://github.com/alvarobp/tdd-by-example/commit/a4eed128186ca55e1b04775a6c5adf13e3000019)
+- No interfaces
+  - [Do not allow us to fake type of an object expected in tests](https://github.com/alvarobp/tdd-by-example/commit/2aed5f225f8b3028f8f55de07da8426c8b066ce4)
