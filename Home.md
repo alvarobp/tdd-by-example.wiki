@@ -9,5 +9,6 @@
 - [Abstract-like methods](https://github.com/alvarobp/tdd-by-example/commit/a4eed128186ca55e1b04775a6c5adf13e3000019)
 - No interfaces
   - [Do not allow us to fake type of an object expected in tests](https://github.com/alvarobp/tdd-by-example/commit/2aed5f225f8b3028f8f55de07da8426c8b066ce4)
+  - But [We can express them through module/inheritance](https://github.com/alvarobp/tdd-by-example/commit/97a6f860893946cefd9bf1ddcb448aa57312688d)
 - [protected methods cannot be accessed in same package/module](https://github.com/alvarobp/tdd-by-example/commit/8ff59b6b308a25cf122c51c52ee347486cc56349)
   - This in Ruby could mean a possible future refactor. I've kept that in my list.
