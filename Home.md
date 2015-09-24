@@ -12,3 +12,6 @@
   - But [We can express them through module/inheritance](https://github.com/alvarobp/tdd-by-example/commit/97a6f860893946cefd9bf1ddcb448aa57312688d)
 - [protected methods cannot be accessed in same package/module](https://github.com/alvarobp/tdd-by-example/commit/8ff59b6b308a25cf122c51c52ee347486cc56349)
   - This in Ruby could mean a possible future refactor. I've kept that in my list.
+- [Array in Ruby compares elements](https://github.com/alvarobp/tdd-by-example/commit/a26864253e77f2e52e56fd789b77849a96cd738e)
+- [No private classes](https://github.com/alvarobp/tdd-by-example/commit/a26864253e77f2e52e56fd789b77849a96cd738e)
+- [Faking hash with zero does not work](https://github.com/alvarobp/tdd-by-example/commit/a26864253e77f2e52e56fd789b77849a96cd738e)
