@@ -15,3 +15,6 @@
 - [Array in Ruby compares elements](https://github.com/alvarobp/tdd-by-example/commit/a26864253e77f2e52e56fd789b77849a96cd738e)
 - [No private classes](https://github.com/alvarobp/tdd-by-example/commit/a26864253e77f2e52e56fd789b77849a96cd738e)
 - [Faking hash with zero does not work](https://github.com/alvarobp/tdd-by-example/commit/a26864253e77f2e52e56fd789b77849a96cd738e)
+- No built-in assert method:
+  - [https://github.com/alvarobp/tdd-by-example/commit/40bf3ecddabaf8507ceba92e1c28e296c14bfb0c](https://github.com/alvarobp/tdd-by-example/commit/40bf3ecddabaf8507ceba92e1c28e296c14bfb0c)
+  - [https://github.com/alvarobp/tdd-by-example/commit/87ac4863483bd7a3ba90b64a7e3be578a36fb9db](https://github.com/alvarobp/tdd-by-example/commit/87ac4863483bd7a3ba90b64a7e3be578a36fb9db)
